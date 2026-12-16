@@ -1,0 +1,224 @@
+{
+ "note": "Crops for scripts/process-photos.mjs. Masters live outside git in masters/bakery-alba (see PHOTOS.md). Every photo here was generated with AI on the owner's Higgsfield account; a real bakery replaces them with its own.",
+ "photos": [
+  {
+   "name": "hero",
+   "master": "generated/hero",
+   "ratio": "4:5",
+   "width": 1600,
+   "widths": [
+    480,
+    720,
+    960,
+    1280,
+    1600
+   ],
+   "avif": true,
+   "alt": "Loaves, an olive fougasse and morning buns on a stone shelf in the first low sun"
+  },
+  {
+   "name": "share",
+   "master": "generated/hero",
+   "ratio": "40:21",
+   "width": 1200,
+   "position": "centre",
+   "widths": [],
+   "alt": "Bread and morning buns on a stone shelf in the early sun"
+  },
+  {
+   "name": "morning-bun",
+   "master": "generated/morning-bun-cut",
+   "ratio": "1:1",
+   "width": 960,
+   "alpha": true,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "alt": "A glossy spiral morning bun with caramelised orange-cardamom sugar",
+   "anchor": "bottom"
+  },
+  {
+   "name": "croissant",
+   "master": "generated/croissant-cut",
+   "ratio": "1:1",
+   "width": 960,
+   "alpha": true,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "alt": "A golden butter croissant with crisp flaky layers",
+   "anchor": "bottom"
+  },
+  {
+   "name": "zaatar-twist",
+   "master": "generated/zaatar-twist-cut",
+   "ratio": "1:1",
+   "width": 960,
+   "alpha": true,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "alt": "A long twisted pastry with feta, coated in za’atar and sesame",
+   "anchor": "bottom"
+  },
+  {
+   "name": "cardamom-knot",
+   "master": "generated/cardamom-knot-cut",
+   "ratio": "1:1",
+   "width": 960,
+   "alpha": true,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "alt": "A knotted cardamom bun with pearl sugar",
+   "anchor": "bottom"
+  },
+  {
+   "name": "fougasse",
+   "master": "generated/fougasse-cut",
+   "ratio": "1:1",
+   "width": 960,
+   "alpha": true,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "alt": "A leaf-shaped olive fougasse with green and black olives and rosemary",
+   "anchor": "bottom"
+  },
+  {
+   "name": "country-loaf",
+   "master": "generated/country-loaf-cut",
+   "ratio": "1:1",
+   "width": 960,
+   "alpha": true,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "alt": "A round, deeply scored country sourdough loaf with a dark crust",
+   "anchor": "bottom"
+  },
+  {
+   "name": "fig-loaf",
+   "master": "generated/fig-loaf-cut",
+   "ratio": "1:1",
+   "width": 960,
+   "alpha": true,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "alt": "A fig and walnut loaf, one end cut to show the figs and walnuts",
+   "anchor": "bottom"
+  },
+  {
+   "name": "olive-oil-cake",
+   "master": "generated/olive-oil-cake-cut",
+   "ratio": "1:1",
+   "width": 960,
+   "alpha": true,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "alt": "A slice of golden olive oil and orange cake with powdered sugar",
+   "anchor": "bottom"
+  },
+  {
+   "name": "spinach-pie",
+   "master": "generated/spinach-pie-cut",
+   "ratio": "1:1",
+   "width": 960,
+   "alpha": true,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "alt": "A triangular filo pie with spinach and feta, scattered with nigella seeds",
+   "anchor": "bottom"
+  },
+  {
+   "name": "shakshuka",
+   "master": "generated/shakshuka",
+   "ratio": "4:5",
+   "width": 1200,
+   "widths": [
+    480,
+    960,
+    1200
+   ],
+   "alt": "Shakshuka in a black pan: eggs in red pepper and tomato sauce with feta, and toasted sourdough"
+  },
+  {
+   "name": "labneh-toast",
+   "master": "generated/labneh-toast",
+   "ratio": "4:5",
+   "width": 1200,
+   "widths": [
+    480,
+    960,
+    1200
+   ],
+   "alt": "Sourdough toast with labneh, cucumber, za’atar, mint and green olive oil"
+  },
+  {
+   "name": "dough",
+   "master": "generated/dough",
+   "ratio": "3:2",
+   "width": 2000,
+   "widths": [
+    640,
+    1280,
+    2000
+   ],
+   "alt": "Before dawn: sourdough divided into rounds on a floured bench under one lamp"
+  },
+  {
+   "name": "oven",
+   "master": "generated/oven",
+   "ratio": "3:2",
+   "width": 2000,
+   "widths": [
+    640,
+    1280,
+    2000
+   ],
+   "alt": "Freshly baked country loaves on a wooden peel in front of the open stone oven"
+  },
+  {
+   "name": "room",
+   "master": "generated/room",
+   "ratio": "3:2",
+   "width": 2000,
+   "widths": [
+    640,
+    1280,
+    2000
+   ],
+   "alt": "The empty café in the morning: white plaster, terracotta tiles, bistro tables and an open arched door"
+  }
+ ]
+}

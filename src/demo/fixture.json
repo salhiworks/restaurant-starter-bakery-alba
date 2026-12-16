@@ -1,0 +1,1182 @@
+{
+  "format": "restaurant-engine-demo-fixture@1",
+  "source": "Snapshot of restaurant_admin_get_menu / _get_settings / _get_configuration from a local engine database configured by scripts/snapshot-fixture.mjs (fictional data).",
+  "menu": {
+    "locale": "en-US",
+    "currency": "USD",
+    "exponent": 2,
+    "revision": 1,
+    "timeZone": "America/Los_Angeles",
+    "allergens": [
+      {
+        "code": "gluten",
+        "label": "Cereals containing gluten",
+        "usedBy": 14,
+        "builtin": true
+      },
+      {
+        "code": "crustaceans",
+        "label": "Crustaceans",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "eggs",
+        "label": "Eggs",
+        "usedBy": 6,
+        "builtin": true
+      },
+      {
+        "code": "fish",
+        "label": "Fish",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "peanuts",
+        "label": "Peanuts",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "soybeans",
+        "label": "Soybeans",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "milk",
+        "label": "Milk",
+        "usedBy": 10,
+        "builtin": true
+      },
+      {
+        "code": "nuts",
+        "label": "Tree nuts",
+        "usedBy": 6,
+        "builtin": true
+      },
+      {
+        "code": "celery",
+        "label": "Celery",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "mustard",
+        "label": "Mustard",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "sesame",
+        "label": "Sesame",
+        "usedBy": 4,
+        "builtin": true
+      },
+      {
+        "code": "sulphites",
+        "label": "Sulphur dioxide and sulphites",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "lupin",
+        "label": "Lupin",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "molluscs",
+        "label": "Molluscs",
+        "usedBy": 0,
+        "builtin": true
+      }
+    ],
+    "categories": [
+      {
+        "id": "eb555201-c92d-4445-9002-2f75d85e8dc4",
+        "name": "Today’s bakes",
+        "items": [
+          {
+            "id": "ca23cb29-54cb-4cf2-a0af-8927fb4e5933",
+            "name": "Morning bun",
+            "image": "photos/morning-bun.png",
+            "price": 525,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-15T17:48:44.172Z",
+            "categoryId": "eb555201-c92d-4445-9002-2f75d85e8dc4",
+            "description": "Croissant dough rolled with orange zest and cardamom sugar, baked until the edges caramelise.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "1863a379-62e4-49f1-a42c-f3010ab736b7",
+            "name": "Butter croissant",
+            "image": "photos/croissant.png",
+            "price": 475,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-15T17:48:44.263Z",
+            "categoryId": "eb555201-c92d-4445-9002-2f75d85e8dc4",
+            "description": "Three days from first fold to the oven. Cultured butter, a shattering crust.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "b657583a-ba4e-4b01-a433-f7cfddc1c0ec",
+            "name": "Za’atar and feta twist",
+            "image": "photos/zaatar-twist.png",
+            "price": 550,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-15T17:48:44.278Z",
+            "categoryId": "eb555201-c92d-4445-9002-2f75d85e8dc4",
+            "description": "Puff pastry, sheep’s-milk feta, wild thyme, sumac and toasted sesame.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "3fe9f761-8b70-4ac7-a8d8-0f6c9fa8e8ac",
+            "name": "Cardamom knot",
+            "image": "photos/cardamom-knot.png",
+            "price": 525,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-15T17:48:44.301Z",
+            "categoryId": "eb555201-c92d-4445-9002-2f75d85e8dc4",
+            "description": "A soft enriched dough tied around cardamom butter, finished with pearl sugar.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "d3d9acba-fa01-40d6-8b49-7fd1d4835021",
+            "name": "Olive fougasse",
+            "image": "photos/fougasse.png",
+            "price": 850,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-15T17:48:44.353Z",
+            "categoryId": "eb555201-c92d-4445-9002-2f75d85e8dc4",
+            "description": "A leaf of olive-oil dough with Castelvetrano and Kalamata olives and rosemary.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "3f0c4002-af3a-4d75-9e67-62adb673c02b",
+            "name": "Country loaf",
+            "image": "photos/country-loaf.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "20cbbc6d-d746-4491-8392-c9d8a4ed425c",
+                "name": "Half",
+                "price": 700,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "16181ea8-1258-42b6-9897-679e99a75454",
+                "name": "Whole",
+                "price": 1200,
+                "available": false,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-15T17:48:44.362Z",
+            "categoryId": "eb555201-c92d-4445-9002-2f75d85e8dc4",
+            "description": "Our everyday sourdough: wheat, a little rye, a long cold rise and a dark crust.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 4,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "576aa7fe-df41-42f1-a5cd-d65ca48fc4db",
+            "name": "Fig and walnut loaf",
+            "image": "photos/fig-loaf.png",
+            "price": 1300,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "contains"
+              }
+            ],
+            "available": false,
+            "updatedAt": "2026-12-15T17:48:44.726Z",
+            "categoryId": "eb555201-c92d-4445-9002-2f75d85e8dc4",
+            "description": "Black Mission figs, toasted walnuts and a touch of anise in a rye sourdough.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 4,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "015b30ff-3a2a-4a8b-b2f0-49e83950e0cc",
+            "name": "Olive oil cake, slice",
+            "image": "photos/olive-oil-cake.png",
+            "price": 625,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-15T17:48:44.382Z",
+            "categoryId": "eb555201-c92d-4445-9002-2f75d85e8dc4",
+            "description": "Orange, olive oil and almond flour, with a thin crackled sugar crust.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "2a1c8b85-ecb1-4d96-b2b0-eb0907e2488c",
+            "name": "Spinach and feta pie",
+            "image": "photos/spinach-pie.png",
+            "price": 775,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-15T17:48:44.390Z",
+            "categoryId": "eb555201-c92d-4445-9002-2f75d85e8dc4",
+            "description": "Filo, spinach, dill, scallion and feta, scattered with nigella seeds.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-15T17:48:44.138Z",
+        "description": "Out of the oven from half past six. When a tray is gone, it is gone until tomorrow."
+      },
+      {
+        "id": "39c97eeb-68fa-4c9e-8889-c880688614a7",
+        "name": "Breakfast",
+        "items": [
+          {
+            "id": "a261b5fc-2ca5-4eb4-8c18-9ab9d0dee96f",
+            "name": "Shakshuka",
+            "image": "photos/shakshuka.jpg",
+            "price": 1500,
+            "visible": true,
+            "groupIds": [
+              "1d0e3a15-4cf9-46ef-8788-2b69ace96c96",
+              "de3fad6f-c7ef-4b34-8d54-878a5f15420c"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-15T17:48:44.400Z",
+            "categoryId": "39c97eeb-68fa-4c9e-8889-c880688614a7",
+            "description": "Eggs baked in peppers and tomato with cumin and feta, and a slice of toast for the pan.",
+            "dietaryTags": [
+              "vegetarian",
+              "spicy"
+            ],
+            "maxQuantity": null,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "b520f592-58bc-4109-a541-1ea4ebeef92e",
+            "name": "Labneh toast",
+            "image": "photos/labneh-toast.jpg",
+            "price": 1200,
+            "visible": true,
+            "groupIds": [
+              "1d0e3a15-4cf9-46ef-8788-2b69ace96c96",
+              "4fa53f43-8067-4afb-bbe8-9070abee2990"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-15T17:48:44.480Z",
+            "categoryId": "39c97eeb-68fa-4c9e-8889-c880688614a7",
+            "description": "Thick labneh on sourdough with cucumber, za’atar, mint and green olive oil.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": null,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "e492f2db-8f8d-42d3-bc31-0e516e21ffc7",
+            "name": "Tomato toast",
+            "image": null,
+            "price": 900,
+            "visible": true,
+            "groupIds": [
+              "1d0e3a15-4cf9-46ef-8788-2b69ace96c96"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-15T17:48:44.490Z",
+            "categoryId": "39c97eeb-68fa-4c9e-8889-c880688614a7",
+            "description": "Grated summer tomato, garlic, olive oil and flaky salt on grilled sourdough.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": null,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "0328edf2-eadb-4faf-928e-11dbc838159b",
+            "name": "Yogurt, honey and granola",
+            "image": null,
+            "price": 950,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-15T17:48:44.509Z",
+            "categoryId": "39c97eeb-68fa-4c9e-8889-c880688614a7",
+            "description": "Strained yogurt, our granola, orange blossom honey and the morning’s fruit.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": null,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [
+          {
+            "end": "11:30",
+            "start": "06:30",
+            "weekday": 2
+          },
+          {
+            "end": "11:30",
+            "start": "06:30",
+            "weekday": 3
+          },
+          {
+            "end": "11:30",
+            "start": "06:30",
+            "weekday": 4
+          },
+          {
+            "end": "11:30",
+            "start": "06:30",
+            "weekday": 5
+          },
+          {
+            "end": "11:30",
+            "start": "06:30",
+            "weekday": 6
+          },
+          {
+            "end": "11:30",
+            "start": "07:00",
+            "weekday": 7
+          }
+        ],
+        "updatedAt": "2026-12-15T17:48:44.147Z",
+        "description": "From the kitchen until half past eleven."
+      },
+      {
+        "id": "3a44559b-f813-40d9-ab79-d7f40ceb3aaa",
+        "name": "Coffee and tea",
+        "items": [
+          {
+            "id": "e93c3cf5-3cd7-4af6-9029-ffc35c34f2ab",
+            "name": "Espresso",
+            "image": null,
+            "price": 375,
+            "visible": true,
+            "groupIds": [
+              "4c0f8620-169a-4949-a57a-7abe0690a309"
+            ],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-15T17:48:44.518Z",
+            "categoryId": "3a44559b-f813-40d9-ab79-d7f40ceb3aaa",
+            "description": "",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "c6167e8f-8231-435b-8f86-bc892539f41d",
+            "name": "Cortado",
+            "image": null,
+            "price": 450,
+            "visible": true,
+            "groupIds": [
+              "c88a5f69-d2b8-43a5-bc9b-8d83068e2633",
+              "4c0f8620-169a-4949-a57a-7abe0690a309"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-15T17:48:44.527Z",
+            "categoryId": "3a44559b-f813-40d9-ab79-d7f40ceb3aaa",
+            "description": "",
+            "dietaryTags": [
+              "vegetarian",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "eb90f139-851e-4538-86be-cd2e96c1ed12",
+            "name": "Latte",
+            "image": null,
+            "price": 575,
+            "visible": true,
+            "groupIds": [
+              "c88a5f69-d2b8-43a5-bc9b-8d83068e2633",
+              "4c0f8620-169a-4949-a57a-7abe0690a309"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-15T17:48:44.548Z",
+            "categoryId": "3a44559b-f813-40d9-ab79-d7f40ceb3aaa",
+            "description": "",
+            "dietaryTags": [
+              "vegetarian",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "066d3a1c-1fd7-4341-ad7c-f1d8fbccff69",
+            "name": "Fresh mint tea",
+            "image": null,
+            "price": 450,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-15T17:48:44.555Z",
+            "categoryId": "3a44559b-f813-40d9-ab79-d7f40ceb3aaa",
+            "description": "A pot of spearmint and green tea, sweetened only if you ask.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "ad7f874c-2fb8-4aaa-bcd7-c642a6afe902",
+            "name": "Fresh orange juice",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "f9079ac7-ed98-48c8-af54-665da72e291b",
+                "name": "Small",
+                "price": 500,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "f14efcbd-0f41-4404-b110-a48043caf43b",
+                "name": "Large",
+                "price": 750,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-15T17:48:44.576Z",
+            "categoryId": "3a44559b-f813-40d9-ab79-d7f40ceb3aaa",
+            "description": "",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-15T17:48:44.159Z",
+        "description": "Espresso from a small roaster up the coast."
+      },
+      {
+        "id": "cc6ec2f4-1e69-4406-9b25-9370a97b0cce",
+        "name": "To take home",
+        "items": [
+          {
+            "id": "2d0c5306-957c-435f-8ce1-6dbb3865237c",
+            "name": "Bakehouse granola, 12 oz",
+            "image": null,
+            "price": 1200,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-15T17:48:44.602Z",
+            "categoryId": "cc6ec2f4-1e69-4406-9b25-9370a97b0cce",
+            "description": "Oats, almonds, pistachios, sesame, olive oil and honey, baked slowly.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "2b4cd7ba-0239-4d1a-9604-ed26391b711b",
+            "name": "Olive oil, 500 ml",
+            "image": null,
+            "price": 2400,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-15T17:48:44.612Z",
+            "categoryId": "cc6ec2f4-1e69-4406-9b25-9370a97b0cce",
+            "description": "The oil we bake with, from a small grove inland.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 4,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-15T17:48:44.165Z",
+        "description": ""
+      }
+    ],
+    "dietaryTags": [
+      {
+        "code": "vegetarian",
+        "label": "Vegetarian",
+        "usedBy": 12,
+        "builtin": true
+      },
+      {
+        "code": "vegan",
+        "label": "Vegan",
+        "usedBy": 8,
+        "builtin": true
+      },
+      {
+        "code": "gluten_free",
+        "label": "Gluten-free",
+        "usedBy": 6,
+        "builtin": true
+      },
+      {
+        "code": "dairy_free",
+        "label": "Dairy-free",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "halal",
+        "label": "Halal",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "kosher",
+        "label": "Kosher",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "spicy",
+        "label": "Spicy",
+        "usedBy": 1,
+        "builtin": true
+      }
+    ],
+    "nextOpening": "2026-12-16T14:30:00.000Z",
+    "modifierGroups": [
+      {
+        "id": "4fa53f43-8067-4afb-bbe8-9070abee2990",
+        "max": 2,
+        "min": 0,
+        "name": "Add to it",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "e224230c-2acd-4c22-b3e1-2d1b6db091a5",
+            "name": "Soft egg",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 250,
+            "availableAgainAt": null
+          },
+          {
+            "id": "e8f5c2d1-b7a9-43de-87dc-62b961a32462",
+            "name": "Smoked salmon",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 500,
+            "availableAgainAt": null
+          },
+          {
+            "id": "6eb1582d-7c09-41ed-a433-f0a40d8ce8f3",
+            "name": "Avocado",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 300,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-15T17:48:44.126Z",
+        "description": "Up to two."
+      },
+      {
+        "id": "de3fad6f-c7ef-4b34-8d54-878a5f15420c",
+        "max": 2,
+        "min": 0,
+        "name": "Add to it",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "daaabecf-58cb-4c22-959d-f7c18bed86fb",
+            "name": "Another egg",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 250,
+            "availableAgainAt": null
+          },
+          {
+            "id": "5e47b9f4-f050-48f0-8dc8-c7a10709abe5",
+            "name": "Lamb merguez",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 450,
+            "availableAgainAt": null
+          },
+          {
+            "id": "9e5c4b0f-5cc2-4528-b39a-da21ab4f7088",
+            "name": "Avocado",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 300,
+            "availableAgainAt": null
+          },
+          {
+            "id": "54903747-9cd7-4ee8-b2d2-43cfbc26b516",
+            "name": "More feta",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 200,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-15T17:48:44.114Z",
+        "description": "Up to two."
+      },
+      {
+        "id": "c88a5f69-d2b8-43a5-bc9b-8d83068e2633",
+        "max": 1,
+        "min": 1,
+        "name": "Milk",
+        "usedBy": 2,
+        "options": [
+          {
+            "id": "f9c67a18-4d79-4631-9a6c-5cc93cbdc3f3",
+            "name": "Whole",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "a9d47202-50f2-461f-903a-99a1755a440e",
+            "name": "Oat",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "138f8f6b-8214-40a0-80e7-f61a02fed342",
+            "name": "Almond",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-15T17:48:44.014Z",
+        "description": ""
+      },
+      {
+        "id": "4c0f8620-169a-4949-a57a-7abe0690a309",
+        "max": 2,
+        "min": 0,
+        "name": "Something extra",
+        "usedBy": 3,
+        "options": [
+          {
+            "id": "069529f6-d107-449a-af69-a36cf3bca3c5",
+            "name": "Extra shot",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 125,
+            "availableAgainAt": null
+          },
+          {
+            "id": "f104ea02-95db-4d79-8103-a6d46d2200d3",
+            "name": "Cardamom syrup",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "aee97a0c-b95f-46f9-a3f4-f55688c85a86",
+            "name": "Orange blossom honey",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-15T17:48:44.083Z",
+        "description": "Up to two."
+      },
+      {
+        "id": "1d0e3a15-4cf9-46ef-8788-2b69ace96c96",
+        "max": 1,
+        "min": 1,
+        "name": "The toast",
+        "usedBy": 3,
+        "options": [
+          {
+            "id": "3f2d23bb-1f23-4aae-9aac-6972ff9ef7b7",
+            "name": "Country sourdough",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "38f04535-adbb-446a-b45d-821dd96c8c55",
+            "name": "Seeded rye",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "1e9aae96-06ec-4b55-adb3-d52cc745c388",
+            "name": "Gluten-free",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 150,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-15T17:48:44.096Z",
+        "description": ""
+      }
+    ]
+  },
+  "settings": {
+    "businessName": "Alba Bakehouse",
+    "phone": "+18055550163",
+    "email": "hello@alba-bakehouse.example",
+    "addressLine1": "214 Olive Lane",
+    "addressLine2": null,
+    "locality": "Santa Barbara",
+    "region": "CA",
+    "postcode": "93101",
+    "countryCode": "US",
+    "currency": "USD",
+    "locale": "en-US",
+    "timeZone": "America/Los_Angeles",
+    "taxMode": "exclusive",
+    "taxRatePpm": 87500,
+    "taxLabel": "Sales tax",
+    "taxDeliveryFee": false,
+    "acceptanceMode": "manual",
+    "acceptanceExpiryMinutes": 10,
+    "emailRequired": true,
+    "pickupEnabled": true,
+    "pickupPrepMinutes": 10,
+    "pickupMinimum": 0,
+    "deliveryEnabled": false,
+    "deliveryPrepMinutes": 45,
+    "laterTodayEnabled": true,
+    "scheduledDaysAhead": 2,
+    "slotMinutes": 15,
+    "slotCapacity": null,
+    "maxLines": 30,
+    "maxQuantityPerLine": 50,
+    "maxItemsPerOrder": 200,
+    "maxOpenOrdersPerPhone": 3,
+    "ordersPerHourCap": 200,
+    "retentionDays": 90,
+    "trackingAccessDays": 7
+  },
+  "configuration": {
+    "hours": {
+      "opening": [
+        {
+          "opens": "06:30",
+          "closes": "14:00",
+          "weekday": 2
+        },
+        {
+          "opens": "06:30",
+          "closes": "14:00",
+          "weekday": 3
+        },
+        {
+          "opens": "06:30",
+          "closes": "14:00",
+          "weekday": 4
+        },
+        {
+          "opens": "06:30",
+          "closes": "14:00",
+          "weekday": 5
+        },
+        {
+          "opens": "06:30",
+          "closes": "14:00",
+          "weekday": 6
+        },
+        {
+          "opens": "07:00",
+          "closes": "13:00",
+          "weekday": 7
+        }
+      ],
+      "ordering": [
+        {
+          "opens": "06:30",
+          "closes": "13:30",
+          "weekday": 2
+        },
+        {
+          "opens": "06:30",
+          "closes": "13:30",
+          "weekday": 3
+        },
+        {
+          "opens": "06:30",
+          "closes": "13:30",
+          "weekday": 4
+        },
+        {
+          "opens": "06:30",
+          "closes": "13:30",
+          "weekday": 5
+        },
+        {
+          "opens": "06:30",
+          "closes": "13:30",
+          "weekday": 6
+        },
+        {
+          "opens": "07:00",
+          "closes": "12:30",
+          "weekday": 7
+        }
+      ]
+    },
+    "closures": [],
+    "deliveryZones": [],
+    "paymentMethods": [
+      {
+        "code": "cash",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": false,
+        "available": true
+      },
+      {
+        "code": "card_in_person",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": false,
+        "available": true
+      },
+      {
+        "code": "online",
+        "kind": "online",
+        "pickup": true,
+        "enabled": false,
+        "delivery": true,
+        "available": false
+      }
+    ]
+  }
+}

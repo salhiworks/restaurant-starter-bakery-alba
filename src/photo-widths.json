@@ -1,0 +1,89 @@
+{
+  "photos/hero.jpg": [
+    480,
+    720,
+    960,
+    1280,
+    1600
+  ],
+  "photos/share.jpg": [],
+  "photos/morning-bun.png": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/croissant.png": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/zaatar-twist.png": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/cardamom-knot.png": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/fougasse.png": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/country-loaf.png": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/fig-loaf.png": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/olive-oil-cake.png": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/spinach-pie.png": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/shakshuka.jpg": [
+    480,
+    960,
+    1200
+  ],
+  "photos/labneh-toast.jpg": [
+    480,
+    960,
+    1200
+  ],
+  "photos/dough.jpg": [
+    640,
+    1280,
+    2000
+  ],
+  "photos/oven.jpg": [
+    640,
+    1280,
+    2000
+  ],
+  "photos/room.jpg": [
+    640,
+    1280,
+    2000
+  ]
+}
