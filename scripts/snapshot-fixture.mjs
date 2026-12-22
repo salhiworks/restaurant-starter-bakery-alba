@@ -72,7 +72,37 @@ try {
   await call('restaurant_admin_save_payment_methods', { p_methods: [{ code: 'cash', enabled: true, pickup: true, delivery: false }, { code: 'card_in_person', enabled: true, pickup: true, delivery: false }] });
 
   // ---- Option groups --------------------------------------------------------
-  const group = async (g) => (await call('restaurant_admin_save_modifier_group', { p_group: g })).id;
+  // What an option brings into a dish. Every dish that offers it says "may contain",
+  // so a choice never adds an allergen the page did not mention.
+  const BRINGS = {
+    'Almond': ['nuts'],
+    'Another egg': ['eggs'],
+    'Country sourdough': ['gluten'],
+    'More feta': ['milk'],
+    'Oat': ['gluten'],
+    'Seeded rye': ['gluten', 'sesame'],
+    'Smoked salmon': ['fish'],
+    'Soft egg': ['eggs'],
+    'Whole': ['milk'],
+  };
+  const broughtBy = new Map();
+  const group = async (g) => {
+    const { id } = await call('restaurant_admin_save_modifier_group', { p_group: g });
+    broughtBy.set(id, g.options.flatMap((x) => BRINGS[x.name] ?? []));
+    return id;
+  };
+  const withOptions = (i) => {
+    if (!i.allergens) return i;
+    const stated = new Set(i.allergens.map((x) => x.code));
+    const added = [...new Set((i.groupIds ?? []).flatMap((id) => broughtBy.get(id) ?? []))].filter((code) => !stated.has(code));
+    // A dish is not called gluten-free or dairy-free when one of its own options is not.
+    const off = [added.includes('gluten') && 'gluten_free', added.includes('milk') && 'dairy_free'];
+    return {
+      ...i,
+      allergens: [...i.allergens, ...added.map((code) => ({ code, level: 'may_contain' }))],
+      ...(i.dietaryTags ? { dietaryTags: i.dietaryTags.filter((tag) => !off.includes(tag)) } : {}),
+    };
+  };
   const o = (name, priceDelta = 0, isDefault = false) => ({ name, priceDelta, isDefault });
   const milk = await group({ name: 'Milk', min: 1, max: 1, options: [o('Whole', 0, true), o('Oat', 75), o('Almond', 75)] });
   const extras = await group({ name: 'Something extra', description: 'Up to two.', min: 0, max: 2, options: [o('Extra shot', 125), o('Cardamom syrup', 75), o('Orange blossom honey', 50)] });
@@ -90,7 +120,7 @@ try {
   const A = (codes, may = []) => ({ allergenInfo: 'provided', allergens: [...codes.map((code) => ({ code, level: 'contains' })), ...may.map((code) => ({ code, level: 'may_contain' }))] });
   const v = (name, price) => ({ name, price });
   const ids = {};
-  const item = async (i) => { ids[i.name] = (await call('restaurant_admin_save_item', { p_item: { allowInstructions: true, ...i } })).id; return ids[i.name]; };
+  const item = async (i) => { ids[i.name] = (await call('restaurant_admin_save_item', { p_item: { allowInstructions: true, ...withOptions(i) } })).id; return ids[i.name]; };
   const nuts = ['nuts'];
   await item({ categoryId: bakes, name: 'Morning bun', description: 'Croissant dough rolled with orange zest and cardamom sugar, baked until the edges caramelise.', price: 525, ...A(['gluten', 'milk', 'eggs'], nuts), dietaryTags: ['vegetarian'], maxQuantity: 12 });
   await item({ categoryId: bakes, name: 'Butter croissant', description: 'Three days from first fold to the oven. Cultured butter, a shattering crust.', price: 475, ...A(['gluten', 'milk', 'eggs'], nuts), dietaryTags: ['vegetarian'], maxQuantity: 12 });

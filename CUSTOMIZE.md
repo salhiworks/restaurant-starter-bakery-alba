@@ -13,6 +13,9 @@ code. A few things are set once in the files, before the first deploy.
   sold out (like the whole country loaf in the demo) can't be chosen in its
   sheet. Delivery is off in the demo; switch it on in the dashboard and the
   checkout and visit page offer it.
+- **Allergens** are set per item. An item should list everything its choices can
+  bring too (a milk, a dip, an extra, a bread), as "may contain" when it depends
+  on the choice. The demo's menu is fictional: enter what your own recipes hold.
 - **Menu pictures:** add a picture of your own to each item in the Menu
   section.
   - *On the shelf* (the category named in `src/content/site.ts`), a bake
