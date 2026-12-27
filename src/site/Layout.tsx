@@ -125,7 +125,7 @@ export function Layout({ children }: { children: ReactNode }) {
           <div className="bar-row">
             <Link to="/" className="brand">
               <Mark className="brand-mark" />
-              <span className="brand-name">{name}</span>
+              <span className={`brand-name${name.length > 14 ? ' is-long' : ''}`}>{name}</span>
               {kind && <span className="brand-kind">{kind}</span>}
               <span className="sr-only">, home</span>
             </Link>

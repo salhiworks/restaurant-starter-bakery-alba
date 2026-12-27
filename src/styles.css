@@ -704,3 +704,10 @@ html:has(dialog[open]) { overflow: hidden; }
   .bake:hover .bake-img, .bake:focus-within .bake-img { transform: none; }
   .ticket, .season { transform: none; }
 }
+
+/* A long name is set smaller and wraps between its words, so it is never cut and the buttons keep their place. Shorter names look the same as before. */
+.brand-name.is-long { font-size: 18px; }
+@media (max-width: 899px) {
+  .brand { flex: 0 1 auto; min-width: 0; }
+  .brand-name.is-long { min-width: 0; font-size: 16px; line-height: 1.1; letter-spacing: 0.12em; overflow-wrap: anywhere; text-wrap: balance; }
+}

@@ -5,7 +5,7 @@ import { readTrackingToken, trackingPath, type OrderStatus, type TrackedOrder } 
 import { useReadable, useTracking } from '@profitstudio/restaurant-engine/react';
 import { client, demo, isSimulated } from '../lib/engine';
 import { money, phone, timeIn } from '../lib/format';
-import { Link } from '../lib/router';
+import { Link, onNavigate } from '../lib/router';
 import { menu, myOrders } from '../lib/store';
 import { WithNumerals } from './Num';
 
@@ -33,10 +33,15 @@ const STEPS: Record<'pickup' | 'delivery', OrderStatus[]> = {
   pickup: ['received', 'accepted', 'preparing', 'ready', 'completed'],
   delivery: ['received', 'accepted', 'preparing', 'out_for_delivery', 'completed'],
 };
+/** The step the drawing shows. A delivery has no 'ready' step of its own: until it leaves, the drawing stays where 'preparing' brought it. */
+const drawn = (o: TrackedOrder): OrderStatus => (o.method === 'delivery' && o.status === 'ready' ? 'preparing' : o.status);
+/** The headline of an order that ended without food: plain words instead of the cheerful ones. */
+const ENDED_AS: Partial<Record<OrderStatus, string>> = { rejected: 'This order was not accepted.', expired: 'This order was not accepted.', cancelled: 'This order was cancelled.', no_show: 'This order was not picked up.' };
 
 function useToken() {
   const [token, setToken] = useState(() => readTrackingToken(location.hash));
-  useEffect(() => { const on = () => setToken(readTrackingToken(location.hash)); window.addEventListener('hashchange', on); return () => window.removeEventListener('hashchange', on); }, []);
+  // The website's own links change the address without a hashchange: listen to both.
+  useEffect(() => { const on = () => setToken(readTrackingToken(location.hash)); const off = onNavigate(on); window.addEventListener('hashchange', on); return () => { off(); window.removeEventListener('hashchange', on); }; }, []);
   return token;
 }
 
@@ -56,7 +61,7 @@ export function OrderPlaced() {
   return (
     <>
       <p className="eyebrow">Order placed</p>
-      <h1 className="page-title">Your order is in.</h1>
+      <h1 className="page-title">{(o && ENDED_AS[o.status]) ?? 'Your order is in.'}</h1>
       {isSimulated && <p className="demo-note" role="note">Demo order: no restaurant receives this. It lives in this browser only.</p>}
       {t.status === 'loading' && <p role="status" className="co-sub">Loading your order…</p>}
       {o && (
@@ -64,7 +69,7 @@ export function OrderPlaced() {
           <div className="track-grid">
             <Ticket o={o} />
             <div className="track-head">
-              <p className="status-line">{o.status === 'received' ? <WithNumerals text={`${o.business.name} will confirm it shortly${o.acceptanceDeadline ? `, by ${timeIn(o.acceptanceDeadline, tz)}` : ''}.`} /> : STATUS[o.status]}</p>
+              <p className="status-line">{o.status === 'received' ? <WithNumerals text={`${o.business.name} will confirm it shortly${o.acceptanceDeadline ? `, by ${timeIn(o.acceptanceDeadline, tz)}` : ''}.`} /> : <>{STATUS[o.status]}{FINAL_BAD.includes(o.status) && o.reason && REASON[o.reason] ? ` — ${REASON[o.reason]}` : ''}</>}</p>
               <p className="track-note">Keep this page’s link to follow your order. Anyone with the link can see it, so share it only with people picking up for you.</p>
               <div className="track-actions">
                 <Link to={trackingPath(token, '/track')} className="btn btn-primary">Track this order</Link>
@@ -116,7 +121,7 @@ export function Track() {
 function Ticket({ o }: { o: TrackedOrder }) {
   const final = FINAL_BAD.includes(o.status);
   const steps = STEPS[o.method];
-  const idx = o.status === 'completed' ? steps.length - 1 : steps.indexOf(o.status);
+  const idx = o.status === 'completed' ? steps.length - 1 : steps.indexOf(drawn(o));
   const open = !final && o.status !== 'completed';
   const tz = useRestaurantTz();
   return (
@@ -124,7 +129,7 @@ function Ticket({ o }: { o: TrackedOrder }) {
       <p className="ticket-shop">{o.business.name}</p>
       <p className="ticket-label">Order</p>
       <p className="ticket-code num">{o.code}</p>
-      <p className="ticket-status">{SHORT[o.status]}</p>
+      <p className="ticket-status">{o.method === 'delivery' && o.status === 'ready' ? 'Ready for the driver' : SHORT[o.status]}</p>
       {open && <p className="ticket-time"><span className="num">{timeIn(o.estimatedReadyAt, tz)}</span> {o.asap ? 'estimated' : 'scheduled'}</p>}
       <ol className="stamps">
         {steps.map((st, i) => <li key={st} className={!final && i <= idx ? 'is-stamped' : undefined} />)}
